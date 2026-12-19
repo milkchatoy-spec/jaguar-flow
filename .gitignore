@@ -1,0 +1,8 @@
+# Capturas USB: artefatos locais de analise.
+# Contem frames JPEG de temas renderizados pelo software da fabricante -
+# NAO redistribuir. Ver NOTICE.md.
+captures/
+
+# Temporarios
+__pycache__/
+*.pyc
